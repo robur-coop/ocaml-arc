@@ -1,3 +1,10 @@
+## v0.0.5 (2026-12-01)
+
+- Reverse the order of signing fields (@dinosaure, [!10][10])
+- Fix the bytecode compilation of binaries (@dinosaure. [!10][10])
+
+[10]: https://git.robur.coop/robur/ocaml-arc/pulls/10
+
 ## v0.0.4 (2026-10-19)
 
 - Upgrade to `dmarc.0.0.3` (@dinosaure, 0fede01, 7d423c1)
