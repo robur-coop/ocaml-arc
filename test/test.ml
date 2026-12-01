@@ -3,7 +3,7 @@ let dns_queries t dns =
   List.map fn dns
 
 let parse dns filename =
-  let ic = open_in filename in
+  let ic = open_in_bin filename in
   let finally () = close_in ic in
   Fun.protect ~finally @@ fun () ->
   let buf = Bytes.create 0x7ff in
