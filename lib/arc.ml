@@ -835,9 +835,8 @@ module Sign = struct
                 (ctx, remove_assoc field_name fields)
             | None -> (ctx, fields) in
           let ctx, _ =
-            List.fold_left fn
-              (Hash.empty, List.rev fields)
-              (Dkim.fields (snd t.msgsig)) in
+            List.fold_left fn (Hash.empty, fields) (Dkim.fields (snd t.msgsig))
+          in
           let fields = Dkim.Digest.Digest { m = (module Hash); ctx } in
           let fields = (snd t.msgsig, fields) in
           let body =
